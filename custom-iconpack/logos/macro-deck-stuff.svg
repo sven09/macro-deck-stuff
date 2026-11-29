@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Macro Deck Stuff: four deck keys, M D S and a 3x3 grid -->
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="300" fill="#ffffff" text-anchor="middle">
+    <rect x="56" y="56" width="440" height="440" rx="96" fill="#7c3aed"/>
+    <text x="276" y="381">M</text>
+    <rect x="528" y="56" width="440" height="440" rx="96" fill="#2563eb"/>
+    <text x="748" y="381">D</text>
+    <rect x="56" y="528" width="440" height="440" rx="96" fill="#ea580c"/>
+    <text x="276" y="853">S</text>
+  </g>
+  <rect x="528" y="528" width="440" height="440" rx="96" fill="#db2777"/>
+  <g fill="#ffffff">
+    <rect x="623" y="623" width="70" height="70" rx="16"/>
+    <rect x="713" y="623" width="70" height="70" rx="16"/>
+    <rect x="803" y="623" width="70" height="70" rx="16"/>
+    <rect x="623" y="713" width="70" height="70" rx="16"/>
+    <rect x="713" y="713" width="70" height="70" rx="16"/>
+    <rect x="803" y="713" width="70" height="70" rx="16"/>
+    <rect x="623" y="803" width="70" height="70" rx="16"/>
+    <rect x="713" y="803" width="70" height="70" rx="16"/>
+    <rect x="803" y="803" width="70" height="70" rx="16"/>
+  </g>
+</svg>

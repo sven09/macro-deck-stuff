@@ -1,0 +1,5 @@
+# npm package downloaded by build.py
+.cache/
+# Build output: dist/Tabler-<version>.macroDeckIconPack and LICENSE-Tabler.txt
+dist/
+*.macroDeckIconPack

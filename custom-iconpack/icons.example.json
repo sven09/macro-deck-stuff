@@ -1,0 +1,8 @@
+{
+  "name": "My Projects",
+  "icons": [
+    { "name": "macro-deck-stuff", "logo": "~/path/to/macro-deck-stuff/custom-iconpack/logos/macro-deck-stuff.svg" },
+    { "name": "my-app", "logo": "~/dev/my-app/assets/icon.png" },
+    { "name": "my-site", "logo": "~/dev/my-site/public/logo.svg", "replace": { "\"black\"": "\"#ffffff\"" } }
+  ]
+}

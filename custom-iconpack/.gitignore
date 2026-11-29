@@ -1,0 +1,4 @@
+# Personal configs and builds belong in ~/.macrodeck-icons/, not here. Just in case:
+icons.json
+dist/
+*.macroDeckIconPack

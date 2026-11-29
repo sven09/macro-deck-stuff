@@ -1,0 +1,5 @@
+# npm package downloaded by build.py
+.cache/
+# Build output: dist/SimpleIcons-<version>.macroDeckIconPack and LICENSE-SimpleIcons.txt
+dist/
+*.macroDeckIconPack
